@@ -1,0 +1,17 @@
+{
+  "name": "gh-daily-brief",
+  "version": "0.1.0",
+  "description": "Generate a concise daily Markdown brief for a GitHub repo using gh api.",
+  "type": "module",
+  "bin": {
+    "gh-daily-brief": "./bin/gh-daily-brief.js"
+  },
+  "scripts": {
+    "smoke": "node ./bin/gh-daily-brief.js --help",
+    "test": "npm run smoke"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
